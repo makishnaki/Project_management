@@ -14,9 +14,9 @@ CRM-запрос: [ССЫЛКА_НА_СДЕЛКУ_ИЛИ_ЛИД](https://b24-935
 
 Общая задача: [ССЫЛКА_НА_ЗАДАЧУ_А_ТЕМЫ_4](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/8/)
 
-Задача запуска: [ССЫЛКА_НА_КООРДИНАЦИОННУЮ_ЗАДАЧУ]
+Задача запуска: [ССЫЛКА_НА_КООРДИНАЦИОННУЮ_ЗАДАЧУ](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/20/)
 
-Бриф запуска: [ССЫЛКА_НА_БРИФ_ИЛИ_РУЧНОЙ_МАРШРУТ]
+Бриф запуска: [ССЫЛКА_НА_БРИФ_ИЛИ_РУЧНОЙ_МАРШРУТ](https://b24-935hpe.bitrix24.ru/doc/H6959hndTZiVfvcF862Q)
 
 ## Проверка представлений и экосистемы
 
@@ -37,5 +37,3 @@ CRM-запрос: [ССЫЛКА_НА_СДЕЛКУ_ИЛИ_ЛИД](https://b24-935
 - [Список или канбан проекта](screenshots/06-project-kanban.png)
 - [Календарь и Гант](screenshots/07-calendar-gantt.png)
 - [Бриф запуска](screenshots/08-launch-brief.png)
-- [Канал CRM-коммуникации](screenshots/09-crm-channel.png)
-- [Автоматизация, процесс и BI](screenshots/10-automation-process-bi.png)
