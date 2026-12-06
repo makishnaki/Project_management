@@ -6,13 +6,13 @@
 
 Репозиторий: [ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ](https://github.com/makishnaki/Project_management)
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24]]
+Проект: [ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24](https://b24-935hpe.bitrix24.ru/online/?IM_COLLAB=chat10)
 
-Задача 1: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ]]
+Задача 1: [ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ](https://b24-935hpe.bitrix24.ru/company/personal/user/1/tasks/task/view/2/)
 
-Задача 2: [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ]]
+Задача 2: [ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ](https://b24-935hpe.bitrix24.ru/company/personal/user/1/tasks/task/view/4/)
 
-Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача 3: [ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ](https://b24-935hpe.bitrix24.ru/company/personal/user/1/tasks/task/view/6/)
 
 ## Скриншоты
 
