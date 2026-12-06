@@ -33,7 +33,8 @@
 ## Скриншоты
 
 - [Контекст задачи Г](screenshots/01-task-g-context.png)
-- [Маршрут и роли](screenshots/02-route-roles.png)
+- [Маршрут и роли1](screenshots/02-route-roles.png)
+- [Маршрут и роли2](screenshots/02-route-roles-v1.png)
 - [Автоматизация или ограничение](screenshots/03-automation-section.png)
 - [Передача на проверку](screenshots/04-transfer-rule.png)
 - [Возврат с замечанием](screenshots/05-return-rule.png)
