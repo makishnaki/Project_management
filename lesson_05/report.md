@@ -37,3 +37,5 @@ CRM-запрос: [ССЫЛКА_НА_СДЕЛКУ_ИЛИ_ЛИД](https://b24-935
 - [Список или канбан проекта](screenshots/06-project-kanban.png)
 - [Календарь и Гант](screenshots/07-calendar-gantt.png)
 - [Бриф запуска](screenshots/08-launch-brief.png)
+- [Канал CRM-коммуникации](screenshots/09-crm-channel.png)
+- [Автоматизация, процесс и BI](screenshots/10-automation-process-bi.png)
