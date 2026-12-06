@@ -2,23 +2,23 @@
 
 Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: [ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ](https://github.com/makishnaki/Project_management)
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: [ССЫЛКА_НА_СВОЙ_ПРОЕКТ](https://b24-935hpe.bitrix24.ru/online/?IM_COLLAB=chat10)
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Источник требований: [ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/6/)
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+Общая задача: [ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/8/)
 
-А1: [[ССЫЛКА_НА_А1]]
+А1: [ССЫЛКА_НА_А1](https://b24-935hpe.bitrix24.ru/company/personal/user/1/tasks/task/view/10/)
 
-А2: [[ССЫЛКА_НА_А2]]
+А2: [ССЫЛКА_НА_А2](https://b24-935hpe.bitrix24.ru/company/personal/user/1/tasks/task/view/12/)
 
-Б: [[ССЫЛКА_НА_Б]]
+Б: [ССЫЛКА_НА_Б](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/14/)
 
-В: [[ССЫЛКА_НА_В]]
+В: [ССЫЛКА_НА_В](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/16/)
 
-Г: [[ССЫЛКА_НА_Г]]
+Г: [ССЫЛКА_НА_Г](https://b24-935hpe.bitrix24.ru/workgroups/group/2/tasks/task/view/18/)
 
 ## Скриншоты
 
