@@ -22,8 +22,8 @@
 
 ## Скриншоты
 
-- [настройки робота уведомления](screenshots/01-task-g-context.png)
-- [настройки робота смены исполнителя](screenshots/02-route-roles.png)
-- [настройки робота создания подзадачи](screenshots/02-route-roles-v1.png)
-- [исходной задачи после перехода](screenshots/03-automation-section.png)
-- [созданной подзадачи с проектом и родительской связью](screenshots/04-transfer-rule.png)
+- [настройки робота уведомления](screenshots/01-notification.png)
+- [настройки робота смены исполнителя](screenshots/02-shema.png)
+- [настройки робота создания подзадачи](screenshots/03-task.png)
+- [исходной задачи после перехода](screenshots/04-after.png)
+- [созданной подзадачи с проектом и родительской связью](screenshots/05-new-task-l8.png)
